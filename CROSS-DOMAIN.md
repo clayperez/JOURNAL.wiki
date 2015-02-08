@@ -1,6 +1,7 @@
 # Cross Domain bullshit
 
-### jQuery.getJSON and Google Spreadsheets.
+### jQuery.getJSON and Google Spreadsheets  
+jQuery.getJSON wasn't returning ANYTHING in Safari or Firefox, but worked in Chrome.
 
 **THE PROBLEM**  
 The following code did not work:
