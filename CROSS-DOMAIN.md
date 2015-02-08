@@ -2,7 +2,7 @@
 
 ### jQuery.getJSON and Google Spreadsheets.
 
-**THE PROBLEM**
+**THE PROBLEM**  
 The following code did not work:
 
 `var url = 'http://spreadsheets.google.com/feeds/worksheets/' + spreadsheetID + '/public/basic?alt=json';`
