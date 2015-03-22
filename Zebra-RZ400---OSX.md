@@ -12,3 +12,7 @@ Probably need to enable web access via: "cupsctl WebInterface=yes"
 7. Selected "Zebra ZPL Label Printer (en)" from dropdown. 
 8. Clicked "Add Printer". 
 9. Did not save any changes to the printer default settings. 
+10. Changed the CUPS device model from Zebra to Raw (might not be necessary after working through my code).
+11. "npm install printer" from the util folder of Rhesus.
+12. Print using zebra.js and it worked.
+
